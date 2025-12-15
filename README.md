@@ -13,6 +13,4 @@ Frontend UI for an offline-first UPI-style payment application.
 - React Native (Expo)
 - TypeScript
 
-## Team
-- Charitha
-- Team Member
+
